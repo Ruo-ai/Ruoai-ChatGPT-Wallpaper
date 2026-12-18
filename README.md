@@ -18,7 +18,15 @@
 ### 我的壁纸与设置
 ![设置](docs/screenshots/wallpaper-settings.webp)
 
-示例壁纸来自 [Wallpaper Engine（Steam）](https://store.steampowered.com/app/431960/) 的 [Steam 创意工坊](https://steamcommunity.com/app/431960/workshop/)。主图使用的工坊项目名称为《就这样吧》，工坊发布者为 JPL（同名项目检索结果，具体项目 ID 尚待核对）。其他示例的原画作者及项目 ID 尚未逐一确认。请在工坊按名称搜索并支持原作者。截图仅用于展示扩展效果，第三方图像及壁纸不属于本项目 MIT 授权范围；公开展示前请确认相关授权。
+### 示例壁纸与版权声明
+
+以上示例壁纸均来自 [Wallpaper Engine（壁纸引擎）](https://store.steampowered.com/app/431960/) 的 [Steam 创意工坊](https://steamcommunity.com/app/431960/workshop/)，仅用于展示本扩展的实际运行效果，为用户提供个性化背景设置参考。
+
+本项目不包含、不提供、不分发上述第三方壁纸的原始资源文件。若您喜欢示例中的壁纸，请自行前往 Wallpaper Engine 创意工坊搜索、订阅并下载相关资源，再通过本扩展导入使用。
+
+所有第三方壁纸及美术作品的版权均归其各自权利人所有，不属于本项目 MIT 开源许可证的授权范围。请尊重原创作品，支持原作者。
+
+本项目为免费开源的娱乐及个性化工具，与 OpenAI、Wallpaper Engine 及 Steam 不存在官方合作或隶属关系。如相关权利人对展示内容存在异议，欢迎通过 GitHub Issues 联系我们，我们将及时处理。
 
 
 ## 功能
