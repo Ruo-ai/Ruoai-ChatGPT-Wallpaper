@@ -13,8 +13,16 @@ Actual extension screenshots (not bundled wallpaper assets).
 
 ![Wallpaper settings](docs/screenshots/wallpaper-settings.webp)
 
-Example wallpapers come from the [Wallpaper Engine Steam Workshop](https://steamcommunity.com/app/431960/workshop/). The featured wallpaper is titled 就这样吧; a matching Workshop listing credits JPL as uploader (exact item ID unverified). Other artwork credits and item IDs remain unverified. Third-party artwork is excluded from the project's MIT license. Confirm permission before public display; obtain wallpapers from their original Workshop listings.
+##Sample Wallpapers and Copyright Statement
+The sample wallpapers above all come from the Wallpaper Engine Steam Workshop and are used only to show how this extension works in practice, providing users with references for personalized background settings.
 
+This project does not include, provide, or distribute the original resource files of the third-party wallpapers mentioned. If you like any of the wallpapers in the samples, please visit the Wallpaper Engine Workshop to search for, subscribe to, and download the relevant resources, and then import them through this extension for use.
+
+A special thanks to the creators of outstanding wallpapers in the Steam Workshop such as "就这样吧", "粉黛红妆改版", "黑发girl", "girl-红妆", "girl-金蝶", "loveliss v3 - alexa..." for their creativity, design, and selfless sharing, which allow us to enjoy richer and more exquisite personalized background effects. We also encourage everyone to go to the Wallpaper Engine Workshop, search for wallpapers they like, and support the original creators by liking, favoriting, and following their works.
+
+All copyrights of third-party wallpapers and art works belong to their respective rights holders and are not covered under this project's MIT open-source license. Please respect original works and support the original creators.
+
+This project is a free and open-source entertainment and personalization tool and has no official partnership or affiliation with OpenAI, Wallpaper Engine, or Steam. If the relevant rights holders have any objections to the displayed content, please contact us via GitHub Issues, and we will handle it promptly.
 
 ## Install
 
