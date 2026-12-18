@@ -1,0 +1,77 @@
+/* One continuous viewport wallpaper. No changes to geometry, text or controls. */
+html.ruoai-wallpaper-active { background: #080c15 !important; }
+html.ruoai-wallpaper-active body { isolation: isolate !important; }
+html.ruoai-wallpaper-active .ruoai-wallpaper-shell {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+html.ruoai-wallpaper-active .ruoai-wallpaper-frame {
+  position: fixed !important; inset: 0 !important; width: 100% !important;
+  height: 100% !important; z-index: -1 !important; border: 0 !important;
+  pointer-events: none !important; display: block !important; margin: 0 !important;
+  padding: 0 !important; background: transparent !important; border-radius: 0 !important;
+  max-width: none !important; max-height: none !important;
+}
+/* Remove layout fades, including pseudo-elements on opaque footer/sidebar strips. */
+html.ruoai-wallpaper-active .ruoai-wallpaper-fade,
+html.ruoai-wallpaper-active .ruoai-wallpaper-shell:is(#thread-bottom,#thread-bottom-container,#thread-footer,#page-header,#stage-slideover-sidebar,#sidebar-footer,[data-testid="composer-footer"],[data-testid="conversation-footer"])::before,
+html.ruoai-wallpaper-active .ruoai-wallpaper-shell:is(#thread-bottom,#thread-bottom-container,#thread-footer,#page-header,#stage-slideover-sidebar,#sidebar-footer,[data-testid="composer-footer"],[data-testid="conversation-footer"])::after,
+html.ruoai-wallpaper-active .ruoai-wallpaper-fade::before,
+html.ruoai-wallpaper-active .ruoai-wallpaper-fade::after {
+  background-color: transparent !important; background-image: none !important;
+}
+
+/* Composer layout only: the actual rounded editor and its children stay native. */
+html.ruoai-wallpaper-active .ruoai-composer-layout,
+html.ruoai-wallpaper-active .ruoai-composer-before::before,
+html.ruoai-wallpaper-active .ruoai-composer-after::after {
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Single, light backdrop only on the output pane. Keep row controls untouched. */
+html.ruoai-wallpaper-active .ruoai-clear,
+html.ruoai-wallpaper-active :is(.ruoai-clear,.ruoai-pane)::before,
+html.ruoai-wallpaper-active :is(.ruoai-clear,.ruoai-pane)::after {
+  background:transparent!important; box-shadow:none!important;
+  filter:none!important; backdrop-filter:none!important; -webkit-backdrop-filter:none!important;
+}
+html.ruoai-wallpaper-active body .ruoai-pane {
+  background:rgba(11,15,24,.29)!important;
+  box-shadow:none!important; filter:none!important;
+  backdrop-filter:blur(4px)!important; -webkit-backdrop-filter:blur(4px)!important;
+}
+html.ruoai-wallpaper-active.light body .ruoai-pane {background:rgba(255,255,255,.38)!important}
+
+/* Header paint must stay transparent even when the split pane is unmounted.
+   These selectors also cover the first frame of a newly mounted header. */
+html.ruoai-wallpaper-active {
+  & :is(#page-header,#thread-header,[data-testid="conversation-header"],main > header,[role="main"] > header,#thread > header,.ruoai-top-strip,
+        :is(main,#thread,[role="main"]) > :is(.pointer-events-none,[aria-hidden="true"]):is(.top-0,[class*="gradient"],[class*="bg-linear"])):not(:is(article,dialog,[role="dialog"],[role="menu"],button,form,[data-message-author-role]) *) {
+    &, &::before, &::after {
+      background:transparent!important;box-shadow:none!important;
+      filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+    }
+    &::before,&::after { transition-property:opacity, transform!important; }
+  }
+  & :is(main,#thread,[role="main"]):not(:is(article,dialog,[role="dialog"],[role="menu"]) *):not(.ruoai-pane) {
+    box-shadow:none!important;
+    &::before,&::after {
+      background:transparent!important;box-shadow:none!important;
+      filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+      transition-property:opacity, transform!important;
+    }
+  }
+}
+
+/* Broad page layout surfaces, including non-chat routes and Dot shells. */
+html.ruoai-wallpaper-active .ruoai-page-surface:not(.ruoai-pane),
+html.ruoai-wallpaper-active .ruoai-page-surface:not(.ruoai-pane)::before,
+html.ruoai-wallpaper-active .ruoai-page-surface:not(.ruoai-pane)::after {
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}

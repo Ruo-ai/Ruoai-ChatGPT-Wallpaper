@@ -1,0 +1,7 @@
+WebWallGL 3.2.0, vendored unmodified from npm webwallgl@3.2.0.
+Upstream: https://github.com/oneincase/webwallgl
+Original package with source and license: https://www.npmjs.com/package/webwallgl/v/3.2.0
+MIT license is included in LICENSE.
+The upstream global bundle contains mediabunny (dependency range ^1.56.0), MPL-2.0.
+MPL license is included in LICENSE-mediabunny; corresponding upstream source is available from https://github.com/Vanilagy/mediabunny and https://www.npmjs.com/package/mediabunny/v/1.56.0.
+The renderer adapter in this extension is independently written; no DSH UI or proprietary wallpaper assets are included.

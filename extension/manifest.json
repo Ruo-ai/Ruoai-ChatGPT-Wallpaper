@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Ruoai · ChatGPT 壁纸",
+  "version": "1.1.0",
+  "description": "全页面统一壁纸，支持本地图片、视频和 Wallpaper Engine 壁纸库导入。",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ruoai 壁纸设置",
+    "default_icon": "assets/icon.png"
+  },
+  "icons": {
+    "128": "assets/icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "wallpaper.html",
+        "assets/*.svg"
+      ],
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ]
+    }
+  ],
+  "version_name": "1.1 正式版",
+  "sandbox": {
+    "pages": [
+      "scene-render.html"
+    ]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';",
+    "sandbox": "sandbox allow-scripts; default-src 'none'; script-src 'self' 'unsafe-eval' blob: data:; style-src 'self' data: 'unsafe-inline'; img-src 'self' blob: data:; media-src blob: data:; connect-src blob: data:; worker-src blob:; font-src blob: data:; frame-src blob:; object-src 'none'; base-uri 'none'; form-action 'none';"
+  }
+}

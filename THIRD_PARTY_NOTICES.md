@@ -1,0 +1,3 @@
+# Third-party notices
+
+The root MIT license applies to original project code only. Bundled WebWallGL 3.2.0 (MIT) and its bundled Mediabunny dependency (MPL-2.0) retain their respective licenses. See `extension/vendor/webwallgl/NOTICE.txt`, `LICENSE`, and `LICENSE-mediabunny` in that directory. Upstream source links are listed in NOTICE.txt. The exact Mediabunny bundled version and corresponding-source availability should be confirmed before public distribution; the upstream notice lists a dependency range rather than a verified resolved version. Do not remove third-party notices. No Steam Workshop works are included.
