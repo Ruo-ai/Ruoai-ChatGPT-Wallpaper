@@ -13,7 +13,8 @@ Actual extension screenshots (not bundled wallpaper assets).
 
 ![Wallpaper settings](docs/screenshots/wallpaper-settings.webp)
 
-##Sample Wallpapers and Copyright Statement
+## Sample Wallpapers and Copyright Statement
+
 The sample wallpapers above all come from the Wallpaper Engine Steam Workshop and are used only to show how this extension works in practice, providing users with references for personalized background settings.
 
 This project does not include, provide, or distribute the original resource files of the third-party wallpapers mentioned. If you like any of the wallpapers in the samples, please visit the Wallpaper Engine Workshop to search for, subscribe to, and download the relevant resources, and then import them through this extension for use.
